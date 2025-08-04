@@ -1,0 +1,69 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 1065606,
+    "appName": "Matrix",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.2"
+    },
+    "vender": "Stashchenko",
+    "venderId": 7080715909,
+    "description": "Matrix watchface for Amazfit devices. This watchface features a futuristic design with a digital clock, date, and battery level display. It is designed to be minimalistic yet functional, providing essential information at a glance. The watchface is compatible with various Amazfit devices and can be customized to suit personal preferences. Enjoy the sleek and modern look of the Matrix watchface while keeping track of time and notifications effortlessly. Perfect for those who appreciate a blend of technology and style.",
+    "icon": "icon.png"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "square": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "Active",
+          "deviceSource": 7995648
+        },
+        {
+          "name": "Active",
+          "deviceSource": 7995649
+        },
+        {
+          "name": "GTS-4",
+          "deviceSource": 8323328
+        },
+        {
+          "name": "GTS-4",
+          "deviceSource": 8323329
+        },
+        {
+          "name": "Cheetah Square",
+          "deviceSource": 8257793
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Matrix"
+    },
+    "uk-UA": {
+      "appName": "Matrix"
+    }
+  },
+  "defaultLanguage": "uk-UA",
+  "debug": false
+}
