@@ -1,7 +1,7 @@
 ### Watchface for amazfit
 
 
-![preview.png](preview.png)
+![preview.png](assets/square/icon.png)
 
 
 Quick-start: https://docs.zepp.com/docs/guides/quick-start/
